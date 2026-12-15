@@ -12,8 +12,8 @@ workspace.
 
 ### Added
 - `zcash_protocol::consensus::{NetworkUpgrade::Nu8, BranchId::Nu8}`. NU8
-  activates on `TestNetwork` at height `4726000` and has no activation height
-  on `MainNetwork`.
+  activates on `MainNetwork` at height `3685000` and on `TestNetwork` at height
+  `4726000`.
 - `zcash_protocol::local_consensus::LocalNetwork::nu8`
 
 ## [0.11.0] - 2026-10-21
